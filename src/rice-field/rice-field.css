@@ -1,0 +1,68 @@
+:root {
+  color: #173736;
+  font-family:
+    Inter, "PingFang SC", "Microsoft YaHei", system-ui, -apple-system,
+    BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #eef6f2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.app-shell {
+  width: 100vw;
+  height: 100vh;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.82), rgba(218, 242, 225, 0.58)),
+    #eef6f2;
+}
+
+.field-stage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+#rice-field-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  cursor: grab;
+}
+
+#rice-field-canvas:active {
+  cursor: grabbing;
+}
+
+.field-caption {
+  position: absolute;
+  top: 22px;
+  right: 22px;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.82);
+  box-shadow: 0 12px 30px rgba(43, 82, 55, 0.12);
+  backdrop-filter: blur(12px);
+  pointer-events: none;
+}
+
+.field-caption p {
+  margin: 0 0 6px;
+  color: #5a7461;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.field-caption strong {
+  color: #173d23;
+  font-size: 20px;
+}
